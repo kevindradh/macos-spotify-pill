@@ -1,0 +1,38 @@
+{
+  "name": "playing-now-launch-film",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Launch film for Playing Now — a native macOS menu bar mini player for Spotify.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts LaunchFilm out/playing-now-launch.mp4 --codec=h264 --crf=16 --audio-codec=aac --audio-bitrate=256k",
+    "render:preview": "remotion render src/index.ts LaunchFilm out/playing-now-preview.mp4 --scale=0.5 --codec=h264 --crf=22 --audio-codec=aac",
+    "render:4k": "remotion render src/index.ts LaunchFilm4K out/playing-now-launch-4k.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k",
+    "render:vertical": "remotion render src/index.ts LaunchFilmVertical out/playing-now-launch-vertical.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=256k",
+    "still": "remotion still src/index.ts LaunchFilm",
+    "typecheck": "tsc --noEmit",
+    "audio": "node scripts/build-audio.mjs",
+    "assets": "node scripts/build-assets.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/media": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "overrides": {
+    "@remotion/cli": {
+      "semver@7.5.3": "7.8.6"
+    }
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "playwright-core": "^1.56.0",
+    "pngjs": "^7.0.0",
+    "typescript": "5.9.3"
+  }
+}

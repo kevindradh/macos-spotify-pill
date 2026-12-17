@@ -1,0 +1,36 @@
+{
+  "fps": 60,
+  "width": 1920,
+  "height": 1080,
+  "durationInFrames": 3420,
+  "bpm": 120,
+  "scenes": [
+    { "id": "hook", "start": 0, "end": 4, "label": "Hook" },
+    { "id": "problem", "start": 4, "end": 10, "label": "Problem" },
+    { "id": "reveal", "start": 10, "end": 16, "label": "Product reveal" },
+    { "id": "adaptive", "start": 16, "end": 22, "label": "Adaptive color" },
+    { "id": "marquee", "start": 22, "end": 28, "label": "Marquee" },
+    { "id": "controls", "start": 28, "end": 34, "label": "Controls" },
+    { "id": "floating", "start": 34, "end": 42, "label": "Floating player" },
+    { "id": "craft", "start": 42, "end": 48, "label": "Craft" },
+    { "id": "brand", "start": 48, "end": 57, "label": "Brand and CTA" }
+  ],
+  "cues": {
+    "impacts": [10, 34, 48],
+    "whooshes": [4, 10, 22, 34, 48],
+    "risers": [8.4, 32.4, 46.4],
+    "ui": [
+      { "at": 12.0, "kind": "open" },
+      { "at": 16.0, "kind": "switch" },
+      { "at": 18.0, "kind": "switch" },
+      { "at": 20.0, "kind": "switch" },
+      { "at": 29.0, "kind": "next" },
+      { "at": 30.2, "kind": "toggle" },
+      { "at": 31.6, "kind": "seek" },
+      { "at": 33.2, "kind": "seek" },
+      { "at": 35.2, "kind": "morph" },
+      { "at": 37.2, "kind": "drag" },
+      { "at": 40.6, "kind": "dock" }
+    ]
+  }
+}

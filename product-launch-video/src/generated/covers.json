@@ -1,0 +1,74 @@
+[
+  {
+    "id": "pagi",
+    "title": "Pagi di Jendela",
+    "artist": "Rangkai",
+    "color": {
+      "r": 0.9221124387254793,
+      "g": 0.8585286458333427,
+      "b": 0.7716681985294078
+    },
+    "luminance": 0.7233051725746256,
+    "foreground": "black"
+  },
+  {
+    "id": "bunga",
+    "title": "Bunga Tidur",
+    "artist": "Aruna",
+    "color": {
+      "r": 0.8757680914092251,
+      "g": 0.7465707434052732,
+      "b": 0.8423698688108318
+    },
+    "luminance": 0.5762504071071993,
+    "foreground": "black"
+  },
+  {
+    "id": "ruang",
+    "title": "Ruang Tunggu",
+    "artist": "Monokrom",
+    "color": {
+      "r": 0.08623980565677711,
+      "g": 0.08610870110089379,
+      "b": 0.09801222357182882
+    },
+    "luminance": 0.008128337816009667,
+    "foreground": "white"
+  },
+  {
+    "id": "laut",
+    "title": "Laut Dalam",
+    "artist": "Sagara",
+    "color": {
+      "r": 0.03619980231248408,
+      "g": 0.11535756154748014,
+      "b": 0.17601084982644938
+    },
+    "luminance": 0.011473946288283781,
+    "foreground": "white"
+  },
+  {
+    "id": "terang",
+    "title": "Terang",
+    "artist": "Sore",
+    "color": {
+      "r": 0.8380221653878887,
+      "g": 0.2617722280728152,
+      "b": 0.0993631212075631
+    },
+    "luminance": 0.1830691699202354,
+    "foreground": "black"
+  },
+  {
+    "id": "meja",
+    "title": "Meja Makan",
+    "artist": "Rangkai",
+    "color": {
+      "r": 0.8123639804447245,
+      "g": 0.7461283709194126,
+      "b": 0.6544551332597367
+    },
+    "luminance": 0.5301406004183882,
+    "foreground": "black"
+  }
+]

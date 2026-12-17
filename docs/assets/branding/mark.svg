@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="48" viewBox="0 0 132 48" role="img" aria-label="Playing Now">
+  <defs>
+    <linearGradient id="color" x2="100%" y2="45%">
+      <stop stop-color="#F6D9B7"/>
+      <stop offset=".42" stop-color="#E98A4B"/>
+      <stop offset=".74" stop-color="#D94E1D"/>
+      <stop offset="1" stop-color="#A82F12"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="131" height="47" rx="23.5" fill="url(#color)" stroke="#f7d8bd" stroke-opacity=".42"/>
+  <path transform="translate(53 11) scale(1.3)" d="M6.5 4.2c0-.9.98-1.44 1.72-.96l7.7 4.86c.7.44.7 1.48 0 1.92l-7.7 4.86c-.74.47-1.72-.07-1.72-.97V4.2Z" fill="#FFF9F2"/>
+</svg>

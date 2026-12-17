@@ -1,0 +1,34 @@
+# macOS and local editor state
+.DS_Store
+.idea/
+.vscode/
+*.xcuserstate
+xcuserdata/
+
+# Build products, dependencies, and generated media
+/build/
+/.build/
+/DerivedData/
+node_modules/
+/product-launch-video/out/
+/product-launch-video/public/audio/score.wav
+/product-launch-video/public/covers/
+/product-launch-video/public/wallpaper.png
+*.tsbuildinfo
+*.log
+*.dmg
+*.pkg
+
+# Local credentials and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cer
+*.p12
+*.pfx
+*.mobileprovision
+*.provisionprofile
+*.sqlite*
+*.db
